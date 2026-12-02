@@ -1,0 +1,9 @@
+# キー・認証の物は置かない（VAULT_RULES 第6章）
+.env
+.env.*
+*.key
+*.pem
+credentials*
+*token*
+*secret*
+.DS_Store
